@@ -1,0 +1,78 @@
+
+/* تنسيق الصفحة الرئيسية */
+
+body {
+    font-family: Arial;
+    background-color: #eaf4f4;
+    margin: 0;
+    text-align: center;
+}
+
+/* تنسيق شريط التنقل */
+
+nav {
+    background-color: #075b63;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-size: 17px;
+}
+
+/* تنسيق العناوين */
+
+h1 {
+    color: #075b63;
+    margin: 30px;
+}
+
+h2 {
+    color: #13818a;
+}
+
+/* تنسيق الصور */
+
+.main-image {
+    width: 350px;
+    height: 230px;
+    border-radius: 15px;
+}
+
+/* تنسيق محتوى الصفحات */
+
+.content {
+    background-color: white;
+    margin: 25px;
+    padding: 25px;
+    border-radius: 15px;
+    line-height: 2;
+}
+
+/* تنسيق القوائم */
+
+ul {
+    text-align: right;
+    display: inline-block;
+}
+
+/* تنسيق الفيديو */
+
+.video {
+    width: 80%;
+    max-width: 600px;
+    border-radius: 15px;
+    border: 3px solid #075b63;
+    margin: 20px;
+}
+
+/* تنسيق التذييل */
+
+footer {
+    background-color: #075b63;
+    color: white;
+    padding: 20px;
+    margin-top: 30px;
+}
